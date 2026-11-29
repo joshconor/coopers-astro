@@ -42,7 +42,7 @@ export const products: Product[] = [
   {
     slug: "full-beef",
     name: "Full Beef",
-    price: "$2,800",
+    price: "$2,900",
     weight: "~750–800 lbs packaged",
     shortDesc: "Whole-animal share. Feeds a family for the year.",
     hangingWeight: "900–1,100 lbs",
@@ -72,7 +72,7 @@ export const products: Product[] = [
   {
     slug: "half-beef",
     name: "1/2 Beef",
-    price: "$1,500",
+    price: "$1,600",
     weight: "~300–350 lbs packaged",
     shortDesc: "Half-animal share. The most popular size.",
     badge: "Most Popular",
@@ -102,7 +102,7 @@ export const products: Product[] = [
   {
     slug: "quarter-beef",
     name: "1/4 Beef",
-    price: "$1,000",
+    price: "$1,100",
     weight: "~200–230 lbs packaged",
     shortDesc: "Quarter share. Roughly six months of dinner.",
     hangingWeight: "300–350 lbs",
@@ -132,7 +132,7 @@ export const products: Product[] = [
   {
     slug: "eighth-beef",
     name: "1/8 Beef",
-    price: "$500",
+    price: "$600",
     weight: "~50–60 lbs packaged",
     shortDesc: "Smallest share. Fits in most fridge-top freezers.",
     hangingWeight: "80–90 lbs",
@@ -161,7 +161,7 @@ export const products: Product[] = [
   {
     slug: "full-pig",
     name: "Full Pig",
-    price: "$900",
+    price: "$950",
     weight: "~120–160 lbs",
     shortDesc: "Whole pasture-raised pork share. Cut to your specifications.",
     hangingWeight: "180–220 lbs",
@@ -176,7 +176,7 @@ export const products: Product[] = [
   {
     slug: "half-pig",
     name: "1/2 Pig",
-    price: "$500",
+    price: "$550",
     weight: "~60–80 lbs",
     shortDesc: "Half pasture-raised pork share. Premium pork without the full hog.",
     hangingWeight: "90–110 lbs",
